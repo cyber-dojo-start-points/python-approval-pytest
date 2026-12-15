@@ -1,14 +1,14 @@
 {
-  "display_name": "Python 3.15.2, pytest-approval 0.2.4",
+  "display_name": "Python 3.15.3, pytest-approval 0.2.4",
   "language": [
     "Python",
-    "3.15.2"
+    "3.15.3"
   ],
   "test_framework": [
     "pytest-approval",
     "0.2.4"
   ],
-  "image_name": "ghcr.io/cyber-dojo-languages/python_approval_pytest:72dadf4@sha256:6dc75b8e877235ab810f088425d1c268517cc9ce1ecca606c9121254f2ccfb54",
+  "image_name": "ghcr.io/cyber-dojo-languages/python_approval_pytest:c60ef7d@sha256:f359f5ba58eef01096373a616a918699f493e1c86e900fae2a04f0cfaca33564",
   "visible_filenames": [
     "hiker.py",
     "test_hiker.py",
